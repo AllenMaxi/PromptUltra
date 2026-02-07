@@ -16,11 +16,11 @@ A premium reference for high-performance prompting patterns. Optimized for relia
 
 ## 📖 Contents
 
-1. [Why These Patterns Work](#-why-these-patterns-work)
-2. [Prompt Types and Templates](#-prompt-types-and-templates)
-3. [Quick Reference](#-quick-reference)
-4. [Quick-Start Templates](#-quick-start-templates)
-5. [Notes and Sources](#-notes-and-sources)
+1. [Why These Patterns Work](#why-these-patterns-work)
+2. [Prompt Types and Templates](#prompt-types-and-templates)
+3. [Quick Reference](#quick-reference)
+4. [Quick-Start Templates](#quick-start-templates)
+5. [Notes and Sources](#notes-and-sources)
 
 ---
 
@@ -439,8 +439,25 @@ Output Format:
 
 ## 📜 Notes and Sources
 
-- Content derived from the `ai-prompt-engineering-handbook.pdf`.
-- Includes research references: CoT, ReAct, ToT, Self-Consistency, and MRP.
+### References
+
+1. **Wei, J., et al. (2022).** Chain-of-Thought Prompting Elicits Reasoning in Large Language Models. _NeurIPS_, 35, 24824-24837.
+2. **Yao, S., et al. (2023).** ReAct: Synergizing Reasoning and Acting in Language Models. _ICLR 2023_.
+3. **Yao, S., et al. (2023).** Tree of Thoughts: Deliberate Problem Solving with Large Language Models. _NeurIPS_, 36.
+4. **Wang, X., et al. (2023).** Self-Consistency Improves Chain of Thought Reasoning in Language Models. _ICLR 2023_.
+5. **Gao, Y., et al. (2024).** Meta-Reasoning Prompting for Dynamic Strategy Selection in LLMs. _arXiv preprint_.
+6. **Loureiro, D., et al. (2025).** MAPS: Multi-Layered Self-Reflection with Auto-Prompting. _ACL 2025_.
+7. **Anthropic. (2025).** Claude System Prompt (May 2025). _Leaked via system prompt documentation_.
+8. **Google DeepMind. (2025).** Gemini 3 Prompting Best Practices. _ai.google.dev documentation_.
+9. **Zhang, T., et al. (2023).** Automatic Chain of Thought Prompting in Large Language Models. _ICLR 2023_.
+10. **Kojima, T., et al. (2022).** Large Language Models are Zero-Shot Reasoners. _NeurIPS_, 35, 22199-22213.
+
+### Additional Resources
+
+- **Anthropic Prompt Engineering Guide**: [docs.anthropic.com](https://docs.anthropic.com)
+- **OpenAI Prompt Engineering Best Practices**: [platform.openai.com](https://platform.openai.com)
+- **Gemini API Documentation**: [ai.google.dev](https://ai.google.dev)
+- **Leaked System Prompts Repository**: [github.com/jujumilk3/leaked-system-prompts](https://github.com/jujumilk3/leaked-system-prompts)
 
 ---
 
