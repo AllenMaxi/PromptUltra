@@ -18,6 +18,14 @@ A premium reference for high-performance prompting patterns. Optimized for relia
 
 1. [Why These Patterns Work](#why-these-patterns-work)
 2. [Prompt Types and Templates](#prompt-types-and-templates)
+   - [1. Meta-Cognitive Multi-Agent](#1-meta-cognitive-multi-agent)
+   - [2. Confidence-Based Verification](#2-confidence-based-verification)
+   - [3. Chain-of-Thought (CoT)](#3-chain-of-thought-cot)
+   - [4. ReAct (Reasoning and Acting)](#4-react-reasoning-and-acting)
+   - [5. Tree-of-Thoughts (ToT)](#5-tree-of-thoughts-tot)
+   - [6. Role-Based and Persona Prompting](#6-role-based-and-persona-prompting)
+   - [7. XML Structured Prompting](#7-xml-structured-prompting)
+   - [8. Self-Consistency and Verification](#8-self-consistency-and-verification)
 3. [Quick Reference](#quick-reference)
 4. [Quick-Start Templates](#quick-start-templates)
 5. [Notes and Sources](#notes-and-sources)
@@ -25,14 +33,14 @@ A premium reference for high-performance prompting patterns. Optimized for relia
 ---
 
 > [!IMPORTANT]
-> **Quick Start**: Pick a framework from the **Quick Reference**, paste the template, and replace the bracketed fields.
+> **Quick Start**: Pick a framework from the [Quick Reference](#quick-reference), paste the template, and replace the bracketed fields.
 
 > [!TIP]
 > **Use This When**: You need higher accuracy, multi-step reasoning, or tool-using behavior.
 
 ---
 
-## 🎯 Why These Patterns Work
+## Why These Patterns Work
 
 The handbook highlights several mechanisms that make structured prompts more reliable:
 
@@ -44,7 +52,7 @@ The handbook highlights several mechanisms that make structured prompts more rel
 
 ---
 
-## 🛠️ Prompt Types and Templates
+## Prompt Types and Templates
 
 Below, each prompt type includes a concise rationale and a template you can copy.
 
@@ -159,7 +167,7 @@ Using the same reasoning approach, solve:
 Show your reasoning step by step before the final answer.
 ```
 
-### 4. ReAct (Reasoning + Acting)
+### 4. ReAct (Reasoning and Acting)
 
 > [!NOTE]
 > **Why it works**: Interleaves reasoning with tool actions and keeps decisions grounded in observations.
@@ -255,7 +263,7 @@ Provide the final solution, noting:
 > [!IMPORTANT]
 > ToT shines when there are multiple valid solutions or complex tradeoffs.
 
-### 6. Role-Based & Persona Prompting
+### 6. Role-Based and Persona Prompting
 
 > [!NOTE]
 > **Why it works**: Anchors the model in domain expertise and shapes tone and decision frameworks.
@@ -338,7 +346,7 @@ You are [ROLE DESCRIPTION]
 Final Reminder: [Any closing thoughts]
 ```
 
-### 8. Self-Consistency & Verification
+### 8. Self-Consistency and Verification
 
 > [!NOTE]
 > **Why it works**: Generates multiple solutions and selects the most consistent, improving reliability on hard reasoning tasks.
@@ -390,7 +398,7 @@ If any check fails: revisit and correct.
 
 ---
 
-## 📊 Quick Reference
+## Quick Reference
 
 | Task Type                    | Best Framework   | Trigger Phrase                  |
 | :--------------------------- | :--------------- | :------------------------------ |
@@ -405,7 +413,7 @@ If any check fails: revisit and correct.
 
 ---
 
-## 🚀 Quick-Start Templates
+## Quick-Start Templates
 
 **Minimal Effective Prompt**
 
@@ -437,7 +445,7 @@ Output Format:
 
 ---
 
-## 📜 Notes and Sources
+## Notes and Sources
 
 ### References
 
